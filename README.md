@@ -71,6 +71,11 @@ id(mb_radio).set_group(3);           // applies to messages queued afterwards
 2. On the micro:bit, paste `makecode-example.ts` into the JavaScript tab at makecode.microbit.org and flash it.
 3. Pressing a button on the remote shows a letter on the micro:bit (A, B, X, Y, C, N, S, E, W), and releasing it clears the screen.
 
+## Projects using the remote
+
+- [The Improved Spider Walker](https://github.com/sargo/microbit-wonder-building-kit-projects/tree/main/the-improved-spider-walker):
+  Wonder Building Kit Case 21 with one motor per leg, steered with X/B and the joystick.
+
 ## Troubleshooting
 
 - **Nothing arrives:** check that the group and the band match on both sides.
